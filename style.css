@@ -1,0 +1,138 @@
+body{
+  width: 90%;
+}
+
+
+nav{
+display: flex;
+justify-content: space-between;
+margin-bottom: 2%;
+margin-top: 2%;
+}
+ul{
+display: flex;
+gap: 30px;
+
+}
+
+li{
+list-style: none;
+}
+.box{
+display: flex;
+justify-content: space-between;
+
+
+
+}.ending{
+  display: flex;
+  justify-content: space-around;
+
+  
+}
+.top-10{
+
+display: flex;
+gap: 30px;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    
+}.img{
+   height: 50px;
+
+}
+button{
+background-color: hsl(5, 85%, 63%);
+border: 5px;
+border-radius: 3%;
+width: 35%;
+height: 15%;
+
+}
+.new{
+
+  color:  hsl(35, 77%, 62%);  
+}
+.hydro-elec{
+    background-color:  hsl(240, 100%, 5%);
+  color: white;
+   padding:3rem;
+ 
+   margin-bottom:3%;
+}
+.ending img{
+    height: 10rem;
+}
+.pic{
+  color:  hsl(5, 85%, 63%);
+  
+}
+
+.bright-future{
+font-size:x-large;
+
+}
+.logo{
+  margin-left:40px;
+}
+
+
+@media all and (max-width: 480px) { 
+
+.container{
+   
+    flex-direction: column;
+   
+    
+  }
+
+.box{
+
+flex-direction: column;
+
+
+
+
+}.ending{
+
+  flex-direction: column;
+
+
+  
+}
+.ending img{
+  margin-top: 10%;
+}
+.container{
+
+    flex-direction: column;
+
+    
+}.img{
+   height: 50px;
+   flex-direction: column;
+
+}
+button{
+flex-direction: column;
+background-color: hsl(5, 85%, 63%);
+border: none;
+border-radius: 3%;
+width: 35%;
+height: 15%;
+
+
+
+}
+
+  
+
+
+
+
+}
+
+
+
